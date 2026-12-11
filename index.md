@@ -2,8 +2,8 @@
 
 ## About 
 
-* I am a UM Macau Fellow at [University of Macau](https://econ.fss.um.edu.mo/).  
-* My research interests are Monetary Economics and Banking. 
+* I am an Assistant Professor of Economics at [University of Macau](https://econ.fss.um.edu.mo/academic-staff/).  
+* My research interests are Monetary Economics, Macroeconomics and Banking. 
 
 ---
 
@@ -15,7 +15,8 @@
 * MATLAB (DYNARE)
 
 ### My CV
-* [CV](https://github.com/user-attachments/files/16607124/cv_June2024_sam_ng.pdf)
+* [CV](https://github.com/user-attachments/files/36232799/cv-2026.pdf)
+
 
 
 
