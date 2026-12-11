@@ -1,6 +1,10 @@
 [About](/index) &nbsp; [Research](/Research) &nbsp; [Teaching](/Teaching)
 
 ## Course instructor
+- 2026 (University of Macau)
+  * ECON3001 Money and Banking
+  * ECON8806 Advanced Topics in Macroeconomics
+    
 - 2025 (University of Macau)
   * ECON3001 Money and Banking
   * ECON8806 Advanced Topics in Macroeconomics 
