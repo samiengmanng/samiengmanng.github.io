@@ -6,11 +6,11 @@
 ### Publications
 [**Money and Imperfectly Competitive Credit**](https://www.sciencedirect.com/science/article/pii/S0022053125000961)
   Joint with Allen Head, Timothy Kam and Isaac Pan, *Journal of Economic Theory* (2025), 228, 106050
-  %- [**working paper**](https://github.com/user-attachments/files/20735725/main-2025-06-06.pdf)
+  - [**working paper**](https://github.com/user-attachments/files/20735725/main-2025-06-06.pdf)
 
 [**On a Pecuniary Externality of Competitive Banking through Goods Pricing Dispersion**](https://doi.org/10.1016/j.euroecorev.2025.105112)
  Joint with Timothy Kam, Hyungsuk Lee and Junsang Lee, *European Economic Review* (2025), 179, 105112
-%- [**working paper**](https://github.com/user-attachments/files/21191548/main-July-10.pdf)
+- [**working paper**](https://github.com/user-attachments/files/21191548/main-July-10.pdf)
 
 [**Banking concentration and loan-rate markups in a frictional loan market**](https://www.sciencedirect.com/science/article/pii/S0014292126001376)
 Joint with Mei Dong, Stella HuangFu and Timothy Kam, *European Economic Review* (2026), 188, 105393
